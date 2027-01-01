@@ -1,0 +1,37 @@
+{
+    "geode": "6.2.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "pipikiwi.wave-trail-visible",
+    "name": "Wave Trail Visible",
+    "version": "v1.0.0",
+    "developer": "pipikiwi",
+    "description": "El wave trail se distingue al spamear con muchos Hz/FPS. Solo visual.",
+    "settings": {
+        "enabled": {
+            "type": "bool",
+            "name": "Activado",
+            "default": true
+        },
+        "tooth-size": {
+            "type": "float",
+            "name": "Tamaño mínimo del diente",
+            "description": "5 equivale a 60 FPS en velocidad 1x. Súbelo para que se note más.",
+            "default": 5.0,
+            "min": 1.0,
+            "max": 15.0,
+            "control": {
+                "slider": true,
+                "slider-step": 0.5
+            }
+        },
+        "redraw-60": {
+            "type": "bool",
+            "name": "Redibujar trail a 60 Hz",
+            "description": "Solo el trail se actualiza como en 60. La punta puede quedar un poco atrás.",
+            "default": false
+        }
+    }
+}
